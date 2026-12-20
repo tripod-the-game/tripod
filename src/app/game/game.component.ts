@@ -1,4 +1,4 @@
-import { AfterViewChecked, Component, ElementRef, OnInit, NgZone, ViewChild } from "@angular/core";
+import { AfterViewChecked, Component, ElementRef, OnInit, NgZone, ViewChild, ChangeDetectionStrategy } from "@angular/core";
 import confetti from 'canvas-confetti';
 import { CommonModule } from "@angular/common";
 import { RouterModule } from "@angular/router";
@@ -57,6 +57,7 @@ const DIAGRAM_DOTS_4 = buildDiagramDots(4);
 const DIAGRAM_DOTS_5 = buildDiagramDots(5);
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: "app-game",
   standalone: true,
   imports: [

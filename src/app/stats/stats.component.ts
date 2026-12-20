@@ -1,8 +1,9 @@
-import { Component, EventEmitter, Output, HostListener, OnInit } from '@angular/core';
+import { Component, EventEmitter, Output, HostListener, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { StatsService, ComputedStats } from '../../services/stats.service';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-stats',
   standalone: true,
   imports: [CommonModule],

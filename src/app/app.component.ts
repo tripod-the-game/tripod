@@ -1,4 +1,4 @@
-import { Component, OnInit, AfterViewInit, OnDestroy } from "@angular/core";
+import { Component, OnInit, AfterViewInit, OnDestroy, ChangeDetectionStrategy } from "@angular/core";
 import { Router, RouterOutlet, NavigationStart, NavigationEnd } from "@angular/router";
 import { CommonModule } from "@angular/common";
 import { Capacitor } from "@capacitor/core";
@@ -7,6 +7,7 @@ import { filter, skip } from "rxjs/operators";
 import { LoaderService } from "../services/loader.service";
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: "app-root",
   standalone: true,
   imports: [RouterOutlet, CommonModule],

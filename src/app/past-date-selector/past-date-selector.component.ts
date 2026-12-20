@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Output, OnInit, Input, ViewChild } from '@angular/core';
+import { Component, EventEmitter, Output, OnInit, Input, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { MatFormFieldModule } from '@angular/material/form-field';
@@ -10,6 +10,7 @@ import { StateService } from '../../services/state.service';
 import { StatsService } from '../../services/stats.service';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-past-date-selector',
   standalone: true,
   imports: [CommonModule, FormsModule, MatFormFieldModule, MatInputModule, MatDatepickerModule, MatNativeDateModule],

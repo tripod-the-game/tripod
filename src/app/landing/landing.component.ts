@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
 import { TriangleComponent } from '../triangle/triangle.component';
@@ -7,6 +7,7 @@ import { GameService } from '../../services/game.service';
 import { LoaderService } from '../../services/loader.service';
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-landing',
   standalone: true,
   imports: [CommonModule, RouterModule, TriangleComponent, HowToPlayComponent],

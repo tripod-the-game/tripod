@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Output, HostListener } from "@angular/core";
+import { Component, EventEmitter, Output, HostListener, ChangeDetectionStrategy } from "@angular/core";
 import { CommonModule } from "@angular/common";
 import { FormsModule } from "@angular/forms";
 import { TriangleComponent } from "../triangle/triangle.component";
@@ -16,6 +16,7 @@ const TUTORIAL_POSITIONS = {
 };
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: "app-how-to-play",
   standalone: true,
   imports: [CommonModule, FormsModule, TriangleComponent],
