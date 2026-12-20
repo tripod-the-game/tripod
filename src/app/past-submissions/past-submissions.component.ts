@@ -1,9 +1,10 @@
-import { Component, EventEmitter, Input, Output, HostListener } from "@angular/core";
+import { Component, EventEmitter, Input, Output, HostListener, ChangeDetectionStrategy } from "@angular/core";
 import { CommonModule } from "@angular/common";
 import { TriangleComponent } from "../triangle/triangle.component";
 import { ValidationState } from "../../services/game.service";
 
 @Component({
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: "app-past-submissions",
   standalone: true,
   imports: [CommonModule, TriangleComponent],
